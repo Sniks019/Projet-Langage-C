@@ -1,0 +1,4 @@
+Documentation Tp A, Langage C:
+
+gcc.exe main.c Source/*.c -I Include -o test_vers3 
+Compilation depuis le dossier ou se trouvent les fichiers
